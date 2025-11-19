@@ -1,0 +1,100 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+body {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+.container {
+    border: 1px solid #000;
+    border-radius: 10px;
+    background-color: #0095ff;
+    width: 400px;
+    height: 700px;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    row-gap: 30px;
+}
+
+.title {
+    border-bottom: 3px solid #000;
+    font-size: 2em;
+    font-family: Arial, Helvetica, sans-serif;
+    font-weight: 600;
+    width: 100%;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+.dados {
+    width: 280px;
+    height: 260px;
+    display: flex;
+    flex-direction: column;
+    align-items: end;
+    justify-content: center;
+    row-gap: 15px;
+}
+
+.input {
+    display: flex;
+    flex-direction: row;
+    gap: 20px;
+    align-items: center;
+    justify-content: center;
+}
+#nome,
+#altura,
+#peso {
+    border: none;
+    border-radius: 6px;
+    width: 200px;
+    height: 40px;
+    font-size: large;
+    padding: 3px;
+}
+
+.input > label {
+    font-size: 1.5em;
+}
+
+#calcular,
+#limpar {
+    border: none;
+    border-radius: 8px;
+    box-shadow: 2px 2px 2px 2px #888888;
+    background-color: #000;
+    color: #0095ff;
+    width: 280px;
+    font-size: 1.4em;
+    padding: 8px;
+}
+.resultSpan {
+    border-radius: 8px;
+    background-color: #000;
+    color: #0095ff;
+    width: 280px;
+    height: auto;
+    padding: 10px;
+    font-size: 1.2em;
+    display: flex;
+    align-items: center;
+}
+.result {
+    box-shadow: 2px 2px 2px 2px #888888;
+    background-color: #fff;
+    border-radius: 8px;
+    width: 280px;
+    height: 200px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    padding: 6px;
+}
